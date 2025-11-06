@@ -6,7 +6,6 @@ export default class Reset extends Component {
   }
   
   handleReset = (e) => {
-    // Logic to reset tasks
     e.preventDefault();
     this.props.resetTasks([]);
     console.log("Tasks reset");
